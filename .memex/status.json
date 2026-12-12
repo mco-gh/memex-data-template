@@ -1,0 +1,15 @@
+{
+ "lastRun": "2026-12-12T22:30:00.982Z",
+ "seconds": 0,
+ "counts": {
+  "saved": 0,
+  "enriched": 0,
+  "sites": 0,
+  "checked": 0,
+  "fresh": 0,
+  "added": 0,
+  "suggestions": 0
+ },
+ "note": "Save a few articles first: suggestions are matched against what you saved.",
+ "errors": []
+}
